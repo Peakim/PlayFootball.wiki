@@ -14,3 +14,13 @@ Showcase
 <img width="1920" height="1017" alt="2025-12-10_18 43 13_2" src="https://github.com/user-attachments/assets/e73c7ea8-0306-459a-bb37-96140809ae64" />
 
 
+**Basketball with this plugin (temporary free gift)**
+
+Photo 1
+
+<img width="1920" height="1017" alt="PlayBasketball-ShowCase1" src="https://github.com/user-attachments/assets/f91ec96c-838a-40aa-b307-a0802b3e0b91" />
+
+Photo 2
+
+<img width="1920" height="1017" alt="PlayBasketball-ShowCase2" src="https://github.com/user-attachments/assets/3e8bd0d1-dab4-4463-8d16-886ccf337e5f" />
+
